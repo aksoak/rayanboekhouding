@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Rayan Boekhouding ondersteunt ondernemers met administratie, belastingaangiften en financieel advies."
+    />
+    <title>Rayan Boekhouding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top" aria-label="Rayan Boekhouding home">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="assets/rayan-logo.jpeg" alt="" />
+          </span>
+          <span>Rayan<span>Boekhouding</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Menu openen</span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Hoofdmenu">
+          <a href="#diensten">Diensten</a>
+          <a href="#over-ons">Over ons</a>
+          <a href="#pakketten">Pakketten</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="button button-small nav-cta" href="#afspraak">Afspraak maken</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> Persoonlijke financiële ondersteuning</p>
+            <p class="hero-price">Vanaf <strong>€100</strong> per maand excl. btw</p>
+            <h1>Helder inzicht.<br /><em>Rust in je administratie.</em></h1>
+            <p class="hero-lead">
+              Wij nemen je administratie uit handen en helpen je om slimme
+              financiële keuzes te maken voor jouw bedrijf.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#afspraak">Plan een kennismaking <span aria-hidden="true">→</span></a>
+              <a class="text-link" href="#diensten">Bekijk onze diensten</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Financieel overzicht">
+            <div class="visual-backdrop"></div>
+            <div class="dashboard-card">
+              <div class="dashboard-head">
+                <div>
+                  <span>Maandomzet</span>
+                  <strong>€ 24.860</strong>
+                </div>
+                <span class="trend">+12,4%</span>
+              </div>
+              <div class="chart" aria-hidden="true">
+                <div class="chart-grid"></div>
+                <svg viewBox="0 0 420 170" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#d69b50" stop-opacity=".30" />
+                      <stop offset="100%" stop-color="#d69b50" stop-opacity="0" />
+                    </linearGradient>
+                  </defs>
+                  <path class="area" d="M0 142 C35 138 50 122 78 126 C112 132 126 102 154 108 C184 114 196 82 224 88 C258 94 270 60 302 68 C334 76 352 38 420 28 L420 170 L0 170 Z" />
+                  <path class="line" d="M0 142 C35 138 50 122 78 126 C112 132 126 102 154 108 C184 114 196 82 224 88 C258 94 270 60 302 68 C334 76 352 38 420 28" />
+                </svg>
+              </div>
+              <div class="chart-labels"><span>Jan</span><span>Feb</span><span>Mrt</span><span>Apr</span><span>Mei</span><span>Jun</span></div>
+            </div>
+            <div class="floating-card">
+              <span class="check-icon">✓</span>
+              <div><strong>BTW ingediend</strong><small>Deadline gehaald</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Voordelen">
+        <div class="container trust-grid">
+          <div><strong>1-op-1</strong><span>persoonlijk advies</span></div>
+          <div><strong>Maandelijks</strong><span>helder overzicht</span></div>
+          <div><strong>100%</strong><span>persoonlijke aandacht</span></div>
+          <div><strong>1</strong><span>vast aanspreekpunt</span></div>
+        </div>
+      </section>
+
+      <section class="services section" id="diensten">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> Onze diensten</p>
+              <h2>Alles voor een gezond bedrijf</h2>
+            </div>
+            <p>Van dagelijkse administratie tot strategisch advies: wij bieden ondersteuning die meegroeit met jouw onderneming.</p>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card featured">
+              <div class="service-icon">
+                <svg viewBox="0 0 48 48"><path d="M10 38V20l14-8 14 8v18H10Zm8-18h8m-8 7h8m-8 7h12M16 38V27h16v11" /></svg>
+              </div>
+              <h3>Boekhouding</h3>
+              <p>Een complete en overzichtelijke administratie, zodat je altijd weet waar je bedrijf staat.</p>
+              <a href="#afspraak" aria-label="Meer over boekhouding">Meer weten <span>→</span></a>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 48 48"><path d="M14 38V19m10 19V12m10 26V24M9 38h30M12 19l9-5 8 3 9-7" /></svg>
+              </div>
+              <h3>Belastingadvies</h3>
+              <p>Vervelende verrassingen voorkomen en elke wettelijke fiscale mogelijkheid benutten.</p>
+              <a href="#afspraak" aria-label="Meer over belastingadvies">Meer weten <span>→</span></a>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 48 48"><path d="M24 8v32M15 13h14a6 6 0 0 1 0 12H19a6 6 0 0 0 0 12h15" /></svg>
+              </div>
+              <h3>Salarisadministratie</h3>
+              <p>Betrouwbare loonverwerking en personeelsadministratie, zorgvuldig en op tijd geregeld.</p>
+              <a href="#afspraak" aria-label="Meer over salarisadministratie">Meer weten <span>→</span></a>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16" /><path d="M24 15v10l7 4M12 24h-4m32 0h-4" /></svg>
+              </div>
+              <h3>Periodieke aangiften</h3>
+              <p>BTW-, inkomstenbelasting- en andere aangiften zonder zorgen en op de juiste momenten.</p>
+              <a href="#afspraak" aria-label="Meer over periodieke aangiften">Meer weten <span>→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="over-ons">
+        <div class="container about-grid">
+          <div class="about-image">
+            <div class="image-panel">
+              <div class="document document-one">
+                <span><img src="assets/rayan-logo.jpeg" alt="Rayan Boekhouding" /></span>
+                <strong>Wij helpen u graag</strong>
+                <i></i><i></i><i></i>
+              </div>
+              <div class="document document-two">
+                <span><img src="assets/rayan-logo.jpeg" alt="" /></span>
+                <i></i><i></i>
+              </div>
+              <div class="mini-chart">
+                <div><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <div class="experience-badge"><strong>1-op-1</strong><span>advies op maat</span></div>
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow"><span></span> Over Rayan Boekhouding</p>
+            <h2>Persoonlijk, betrokken en altijd duidelijk</h2>
+            <p>Wij geloven dat goede financiële begeleiding meer is dan alleen cijfers. Het gaat om begrijpen wat jij belangrijk vindt en daar samen praktisch invulling aan geven.</p>
+            <ul class="check-list">
+              <li><span>✓</span> Direct persoonlijk contact</li>
+              <li><span>✓</span> Heldere uitleg, zonder vakjargon</li>
+              <li><span>✓</span> Advies dat bij jouw situatie past</li>
+            </ul>
+            <a class="button button-outline" href="#afspraak">Maak kennis met ons <span>→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing section" id="pakketten">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> Pakketten</p>
+              <h2>Ondersteuning voor elke ondernemer</h2>
+            </div>
+            <p>Kies het pakket dat past bij jouw rechtsvorm. Wij stemmen de dienstverlening af op jouw wensen, situatie en activiteiten.</p>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="pricing-card">
+              <p class="pricing-label">Voor zzp’ers</p>
+              <h3>ZZP</h3>
+              <p class="pricing-price">€100 per maand excl. btw</p>
+              <ul>
+                <li>Boekhouding ZZP</li>
+                <li>BTW-aangiften</li>
+                <li>Persoonlijk contact</li>
+              </ul>
+              <a class="button button-outline" href="#afspraak">Vraag informatie <span>→</span></a>
+            </article>
+
+            <article class="pricing-card">
+              <p class="pricing-label">Voor eenmanszaak</p>
+              <h3>Eenmanszaak</h3>
+              <p class="pricing-price">€100 per maand excl. btw</p>
+              <ul>
+                <li>Boekhouding eenmanszaak</li>
+                <li>Aangiften en administratie</li>
+                <li>Persoonlijk advies</li>
+              </ul>
+              <a class="button button-outline" href="#afspraak">Vraag informatie <span>→</span></a>
+            </article>
+
+            <article class="pricing-card pricing-featured">
+              <p class="pricing-label">Voor vennootschappen</p>
+              <h3>VOF</h3>
+              <p class="pricing-price">€120 per maand excl. btw</p>
+              <ul>
+                <li>Boekhouding VOF</li>
+                <li>Periodieke rapportages</li>
+                <li>Financieel advies</li>
+              </ul>
+              <a class="button" href="#afspraak">Vraag informatie <span>→</span></a>
+            </article>
+
+            <article class="pricing-card">
+              <p class="pricing-label">Voor BV’s</p>
+              <h3>BV & Holding</h3>
+              <p class="pricing-price">Vanaf €150 per maand excl. btw</p>
+              <ul>
+                <li>BV: vanaf €150 per maand excl. btw</li>
+                <li>BV met holding: vanaf €200 per maand excl. btw</li>
+                <li>Salaris- en fiscale ondersteuning</li>
+              </ul>
+              <a class="button button-outline" href="#afspraak">Vraag informatie <span>→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="appointment section" id="afspraak">
+        <div class="container appointment-grid">
+          <div class="appointment-copy">
+            <p class="eyebrow light"><span></span> Kennismaking</p>
+            <h2>Laten we samen<br />naar de cijfers kijken</h2>
+            <p>Plan een vrijblijvend gesprek. We bespreken je situatie en kijken samen naar de ondersteuning die bij je past.</p>
+            <div class="contact-lines">
+              <a href="tel:+31659104186"><span>☎</span> <div><small>Telefoon</small><strong>+31 6 59104186</strong></div></a>
+              <a href="mailto:rayanboekhouding8@gmail.com"><span>✉</span> <div><small>E-mail</small><strong>rayanboekhouding8@gmail.com</strong></div></a>
+            </div>
+          </div>
+
+          <form class="appointment-form" id="appointment-form">
+            <h3>Maak een afspraak</h3>
+            <div class="form-row">
+              <label>Naam<input type="text" name="naam" placeholder="Je volledige naam" required /></label>
+              <label>Gewenste datum<input type="date" name="datum" id="appointment-date" required /></label>
+            </div>
+            <div class="form-row">
+              <label>E-mailadres<input type="email" name="email" placeholder="naam@bedrijf.nl" required /></label>
+              <label>Gewenste tijd
+                <select name="tijd" id="appointment-time" required>
+                  <option value="" disabled selected>Selecteer een tijd</option>
+                  <option value="09:00">09:00</option>
+                  <option value="10:30">10:30</option>
+                  <option value="13:00">13:00</option>
+                  <option value="14:30">14:30</option>
+                  <option value="16:00">16:00</option>
+                </select>
+              </label>
+            </div>
+            <label>Bericht<textarea name="bericht" rows="4" placeholder="Vertel ons kort wat je zoekt" required></textarea></label>
+            <button class="button form-button" type="submit">Afspraak aanvragen <span>→</span></button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand-light" href="#top">
+            <span class="brand-mark" aria-hidden="true">
+              <img src="assets/rayan-logo.jpeg" alt="" />
+            </span>
+            <span>Rayan<span>Boekhouding</span></span>
+          </a>
+          <p>Heldere cijfers. Slim advies. Persoonlijke aandacht.</p>
+        </div>
+        <div><h4>Navigatie</h4><a href="#diensten">Diensten</a><a href="#over-ons">Over ons</a><a href="#pakketten">Pakketten</a></div>
+        <div><h4>Contact</h4><p>Vlissingen, Nederland</p><a href="tel:+31659104186">+31 6 59104186</a><a href="mailto:rayanboekhouding8@gmail.com">rayanboekhouding8@gmail.com</a><p>KvK: 98445332<br />Btw-nummer: NL005331876B59</p></div>
+        <div><h4>Openingstijden</h4><p>Maandag – vrijdag<br />09:00 – 17:30</p></div>
+      </div>
+      <div class="container footer-bottom"><p>© 2026 Rayan Boekhouding. Alle rechten voorbehouden.</p><div><a href="privacy.html">Privacyverklaring</a><a href="voorwaarden.html">Voorwaarden</a></div></div>
+    </footer>
+
+    <script defer src="script.js"></script>
+  </body>
+</html>
