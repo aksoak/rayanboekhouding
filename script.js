@@ -13,6 +13,49 @@ mainNav?.querySelectorAll("a").forEach((link) => {
   });
 });
 
+const starButtons = document.querySelectorAll(".star-rating button");
+const ratingStatus = document.querySelector(".rating-status");
+
+starButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const rating = Number(button.dataset.rating);
+
+    starButtons.forEach((star) => {
+      const isActive = Number(star.dataset.rating) <= rating;
+      star.classList.toggle("is-active", isActive);
+      star.setAttribute("aria-checked", String(star === button));
+    });
+
+    try {
+      localStorage.setItem("rayanWebsiteRating", String(rating));
+    } catch (error) {
+      console.warn("Websitebeoordeling kon niet worden opgeslagen:", error);
+    }
+
+    if (ratingStatus) {
+      ratingStatus.textContent =
+        `${rating} ${rating === 1 ? "ster" : "sterren"} bedankt voor uw beoordeling!`;
+    }
+  });
+});
+
+try {
+  const savedRating = Number(localStorage.getItem("rayanWebsiteRating"));
+  if (savedRating >= 1 && savedRating <= 5) {
+    starButtons.forEach((star) => {
+      const isActive = Number(star.dataset.rating) <= savedRating;
+      star.classList.toggle("is-active", isActive);
+      star.setAttribute("aria-checked", String(Number(star.dataset.rating) === savedRating));
+    });
+    if (ratingStatus) {
+      ratingStatus.textContent =
+        `${savedRating} ${savedRating === 1 ? "ster" : "sterren"} bedankt voor uw beoordeling!`;
+    }
+  }
+} catch (error) {
+  console.warn("Opgeslagen websitebeoordeling kon niet worden geladen:", error);
+}
+
 const appointmentForm = document.querySelector("#appointment-form");
 if (window.emailjs) {
   window.emailjs.init({
